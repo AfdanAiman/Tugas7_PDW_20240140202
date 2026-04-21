@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservasi | The Heritage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">THE HERITAGE</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="form.html" class="active">Reservasi</a>
+            <a href="aboutme.html">FOUNDER</a>
+        </nav>
+    </header>
+
+    <main style="padding: 100px 20px;">
+        <div class="glass-card" style="margin-top: 0; text-align: left;">
+            <form action="index.html" method="GET">
+                <fieldset>
+                    <legend>ROOM RESERVATION</legend>
+                    
+                    <label>Nama Lengkap (Sesuai ID):</label>
+                    <input type="text" name="nama" placeholder="Afdan Aiman Saputra" required>
+
+                    <label>Pilihan Kamar:</label>
+                    <select name="kamar">
+                        <option>Royal Penthouse Suite</option>
+                        <option>Executive Garden Villa</option>
+                        <option>Presidential Suite</option>
+                    </select>
+
+                    <label>Fasilitas Tambahan Hobi Kamu:</label>
+                    <div style="margin: 15px 0;">
+                        <input type="checkbox" name="f" value="spa" style="width: auto;"> Lap Futsal
+                        <input type="checkbox" name="f" value="gym" style="width: auto; margin-left: 20px;"> Gym
+                        <input type="checkbox" name="f" value="pool" style="width: auto; margin-left: 20px;"> Pool Access
+                    </div>
+
+                    <label>Metode Pembayaran:</label>
+                    <div style="margin: 15px 0;">
+                        <input type="radio" name="p" value="cc" checked style="width: auto;"> Credit Card
+                        <input type="radio" name="p" value="tf" style="width: auto; margin-left: 20px;"> Bank Transfer
+                    </div>
+
+                    <label>Permintaan Khusus:</label>
+                    <textarea name="pesan" rows="4" placeholder="Tuliskan permintaan khusus Anda..."></textarea>
+
+                    <label>PIN Keamanan Transaksi:</label>
+                    <input type="password" name="pin" placeholder="****" maxlength="4">
+
+                    <input type="submit" value="KONFIRMASI BOOKING">
+                </fieldset>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
